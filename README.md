@@ -1,5 +1,9 @@
 # Hi there, I'm Eamon Blake I Brizuela! 👋
 
+<p align="center">
+  <img src="profile.jpg" width="180" alt="Eamon's Profile Picture">
+</p>
+
 ### 💻 About Me
 
 I am an aspiring IT professional with an interest in programming, database management, and web development. I enjoy tackling complex problems, exploring new technologies, and developing practical solutions. My journey in technology began when I pursued a Bachelor of Science in Information Technology at New Era University.
