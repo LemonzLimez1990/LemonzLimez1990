@@ -58,9 +58,6 @@ I am an aspiring IT professional with an interest in programming, database manag
 **Other Skills**
 - Communication
 - Problem Solving
-- Adaptability
-- Web Development
-- Data Analytics
 
 ### 📫 Connect With Me
 
